@@ -178,17 +178,6 @@ a:hover { color: var(--action-primary-hover); }
 .ticket { display: grid; grid-template-columns: 1fr auto; gap: var(--gap-lg); border: var(--width-default) solid var(--stroke-strong); border-radius: var(--card); padding: var(--inset-xl); }
 .ticket .code { font: 800 20px/28px var(--font-heading); letter-spacing: 0.08em; }
 
-@media (max-width: 1100px) {
-  :root { --page-margin: var(--spacing-32); }
-  .col-8, .col-4, .col-6 { grid-column: span 12; }
-  .t-title { font-size: 36px; line-height: 44px; }
-}
-@media (max-width: 600px) {
-  :root { --page-margin: var(--spacing-16); }
-  .seat-map { padding: var(--inset-lg); }
-  .ticket { grid-template-columns: 1fr; }
-}
-
 /* banner and photo-row sections (CSS-only art, no images) */
 .banner { min-height: 320px; border-radius: var(--card); padding: var(--inset-xl); display: flex; flex-direction: column; justify-content: flex-end; gap: var(--gap-xs); color: var(--text-inverse); background: linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.85)), repeating-linear-gradient(90deg, var(--red-700) 0 36px, var(--grey-900) 36px 44px); }
 .banner .t-heading { color: var(--text-inverse); }
@@ -213,3 +202,75 @@ a:hover { color: var(--action-primary-hover); }
 .thumb { width: 56px; height: 84px; flex: none; border-radius: var(--control); }
 .thumb-lg { width: 84px; height: 126px; }
 .movie-banner { min-height: 220px; border-radius: var(--card); background: linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.7)), url("../images/banner-theater.svg") center / cover no-repeat; }
+
+/* ---------- Responsive: one set of pages. Breakpoints recorded in DESIGN.md ----------
+   phone  < 600   (design target 390): DESIGN.md Mobile mode values
+   tablet 600-1023 (design target 768)
+   desktop >= 1024 (design target 1440): the base styles above */
+
+.tabbar-spacer { display: none; }
+
+/* tablet and phone: stack the main column and the order summary */
+@media (max-width: 1023px) {
+  :root { --page-margin: var(--spacing-32); }
+  .t-title { font-size: 36px; line-height: 44px; }
+  .grid-12 > .col-8, .grid-12 > aside.col-4, .hero .grid-12 > .col-4 { grid-column: span 12; }
+  .hero .col-4 .poster { max-width: 320px; }
+  .film-card .grid-12 > .col-6 { grid-column: span 12; }
+  .film-card .poster { aspect-ratio: 16 / 9; }
+  aside .card { position: static !important; }
+  .nav a { min-height: 48px; display: inline-flex; align-items: center; }
+  :root { --seat: 48px; }
+  .brand { display: inline-flex; align-items: center; min-height: 48px; }
+  .chip, .btn, .stepper .btn { min-height: 48px; min-width: 48px; }
+  .crumbs a { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; min-width: 48px; }
+}
+
+/* phone: Mobile mode tokens from DESIGN.md */
+@media (max-width: 599px) {
+  :root {
+    --inset-xl: var(--spacing-16); --inset-2xl: var(--spacing-24);
+    --gap-lg: var(--spacing-16); --gap-sm: var(--spacing-12);
+    --section: var(--spacing-32); --page-margin: var(--spacing-16);
+    --icon: 24px; --seat: 48px;
+  }
+  body { padding-bottom: 72px; }
+  .grid-12 > .col-6, .grid-12 > .col-4 { grid-column: span 12; }
+  .t-title { font: 800 32px/40px var(--font-heading); }
+  .t-heading { font-size: 28px; line-height: 36px; }
+  .hero .page { padding-top: var(--spacing-32); padding-bottom: var(--spacing-32); }
+  .hero .col-4 .poster { max-width: none; aspect-ratio: 4 / 3; }
+  .poster { aspect-ratio: 4 / 3; }
+  .film-card .poster { aspect-ratio: 16 / 9; }
+
+  /* header keeps the brand; navigation moves to a bottom tab bar */
+  .site-header .page { min-height: 56px; }
+  .nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; height: 72px; gap: 0; flex-wrap: nowrap;
+         background: var(--background-primary); border-top: var(--width-default) solid var(--stroke-default); }
+  .nav a { flex: 1; justify-content: center; text-align: center; min-height: 72px; padding: 0 var(--inset-sm);
+           border-radius: 0; border-bottom: 0; border-top: var(--spacing-4) solid transparent; font-size: 12px; line-height: 16px; letter-spacing: 0.02em; }
+  .nav a[aria-current="page"] { border-top-color: var(--action-primary); border-bottom-color: transparent; }
+
+  /* controls: Mobile mode heights */
+  .btn { width: 100%; min-height: 56px; }
+  .stepper { width: 100%; justify-content: space-between; }
+  .stepper .btn { width: 56px; }
+  .chip { min-height: 48px; }
+  .row > .btn { flex: 1 1 100%; }
+  .field { width: 100%; }
+  .field input { min-height: 56px; }
+  .field label { font-size: 14px; }
+  .row[style*="gap:24px"] { gap: var(--gap-md) !important; }
+
+  /* seat map scrolls inside its own box; seats stay 48 */
+  .seat-map { align-items: flex-start; padding: var(--inset-lg); }
+  .seat-map > * { margin-inline: auto; }
+  .screen-bar { width: 100%; min-width: 0; }
+  .legend { gap: var(--gap-md); }
+  .legend i { width: 24px; height: 24px; }
+
+  .ticket { grid-template-columns: 1fr; }
+  .lines li { flex-wrap: wrap; }
+  .site-footer .page { flex-direction: column; }
+  .banner, .photo { min-height: 220px; }
+}

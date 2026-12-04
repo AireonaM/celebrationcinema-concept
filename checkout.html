@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Checkout | Celebration Cinema</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+<header class="site-header"><div class="page">
+<a class="brand" href="index.html">Celebration <span>Cinema</span></a>
+<nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Movies</a><a href="showtimes.html">Showtimes</a><a href="theaters.html">Theaters</a><a href="tickets.html">My tickets</a></nav>
+</div></header>
+<nav class="crumbs page" aria-label="Breadcrumb"><a href="index.html">Movies</a> / <a href="seats.html"><span data-film-title></span></a> / Checkout</nav>
+<main>
+
+<section class="section page stack-lg" style="padding-top:var(--gap-lg)">
+<div id="empty-cart" hidden class="card stack-md"><h1 class="t-heading">Your seats are not chosen yet</h1><p class="muted">Pick your seats first, then come back to pay.</p><a class="btn btn-primary" href="seats.html">Choose seats</a></div>
+<div id="checkout-body">
+<div><h1 class="t-heading">Checkout</h1><p class="muted" id="pay-intro"></p></div>
+<form id="pay-form" novalidate class="grid-12" style="margin-top:var(--gap-lg)">
+<div class="col-8 stack-lg">
+<div class="stack-md"><h2 class="t-subheading">Tickets</h2><ul class="lines" id="ticket-lines"></ul></div>
+<div class="stack-md"><h2 class="t-subheading">Payment</h2>
+<p class="notice bad" id="form-error" role="alert" hidden>Some payment details need fixing. They are marked below.</p>
+<div class="row" style="align-items:flex-start;gap:24px">
+<div class="field"><label for="name">Name on card</label><input id="name" name="name" autocomplete="cc-name" placeholder="First and last name"><p class="helper"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm-.75 3.5h1.5v4.5h-1.5V4.5zM8 12.25a.9.9 0 110-1.8.9.9 0 010 1.8z"/></svg><span></span></p><p class="hint">First and last name, as on the card.</p></div>
+<div class="field"><label for="number">Card number</label><input id="number" name="number" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456"><p class="helper"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm-.75 3.5h1.5v4.5h-1.5V4.5zM8 12.25a.9.9 0 110-1.8.9.9 0 010 1.8z"/></svg><span></span></p><p class="hint">16 digits. We add the spaces for you.</p></div>
+</div>
+<div class="row" style="align-items:flex-start;gap:24px">
+<div class="field"><label for="expiry">Expiry</label><input id="expiry" name="expiry" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY"><p class="helper"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm-.75 3.5h1.5v4.5h-1.5V4.5zM8 12.25a.9.9 0 110-1.8.9.9 0 010 1.8z"/></svg><span></span></p><p class="hint">Month and year, like 08/28.</p></div>
+<div class="field"><label for="cvv">CVV</label><input id="cvv" name="cvv" inputmode="numeric" autocomplete="cc-csc" placeholder="123"><p class="helper"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm-.75 3.5h1.5v4.5h-1.5V4.5zM8 12.25a.9.9 0 110-1.8.9.9 0 010 1.8z"/></svg><span></span></p><p class="hint">3 or 4 digits on the card.</p></div>
+</div>
+</div>
+</div>
+<aside class="col-4"><div class="card tinted stack-md">
+<h2 class="t-subheading">Your order</h2>
+<p><strong data-film-title></strong><br><span class="muted" id="o-showtime"></span></p>
+<ul class="lines">
+<li><span id="o-tickets-label"></span><span id="o-tickets"></span></li>
+<li><span>Seats</span><span id="o-seats"></span></li>
+<li><span id="o-fee-label">Booking fee</span><span id="o-fee"></span></li>
+<li class="total"><span>Total</span><span id="o-total"></span></li>
+</ul>
+<p class="t-small muted">The booking fee lets you buy well in advance.</p>
+<button type="submit" class="btn btn-primary" id="pay-btn"><span class="spinner" aria-hidden="true"></span><span id="pay-label">Pay</span>&nbsp;<span id="pay-amount"></span></button>
+<a class="btn btn-secondary" href="seats.html">Back to seats</a>
+</div></aside>
+</form>
+</div>
+</section>
+
+</main>
+<footer class="site-footer"><div class="page">
+<div><p class="t-label">Celebration Cinema</p><p class="t-small muted">Buy in advance so a sold-out showing doesn't derail the plan.</p></div>
+<div class="t-small muted"><p>Your tickets are bought in one payment for the whole group.</p><p>Student concept project, not affiliated with Celebration Cinema.</p><p>No real payment is taken. Do not enter real card details.</p></div>
+</div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>

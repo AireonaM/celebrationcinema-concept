@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Choose showtime and seats | Celebration Cinema</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="seats">
+<header class="site-header"><div class="page">
+<a class="brand" href="index.html">Celebration <span>Cinema</span></a>
+<nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Movies</a><a href="showtimes.html">Showtimes</a><a href="theaters.html">Theaters</a><a href="tickets.html">My tickets</a></nav>
+</div></header>
+<nav class="crumbs page" aria-label="Breadcrumb"><a href="index.html">Movies</a> / <a href="movie.html"><span data-film-title></span></a> / Choose showtime and seats</nav>
+<main>
+
+<section class="section page stack-lg" style="padding-top:var(--gap-lg)">
+<div><h1 class="t-heading"><span data-film-title></span>: choose showtime and seats</h1><p class="muted">At <span data-theater></span>. Everything for your group is on this page.</p></div>
+<div class="grid-12">
+<div class="col-8 stack-lg">
+<div class="stack-md"><h2 class="t-subheading">Day</h2><div class="row" id="day-chips"></div><p class="notice ok" id="day-note" hidden>Discount Day: every ticket costs less on Tuesday.</p></div>
+<div class="stack-md"><h2 class="t-subheading">Showtime</h2><div class="row" id="time-chips"></div><p class="notice warn" id="time-note" hidden role="status"><span></span></p></div>
+<div class="stack-md"><h2 class="t-subheading">Format</h2><div class="row" id="format-chips"></div></div>
+<div class="stack-md"><h2 class="t-subheading">Tickets</h2>
+<div class="stepper"><button type="button" class="btn btn-secondary" id="tickets-minus" aria-label="Fewer tickets">−</button><output id="ticket-count" aria-live="polite">3</output><button type="button" class="btn btn-secondary" id="tickets-plus" aria-label="More tickets">+</button></div>
+<p class="notice" id="found" role="status"></p></div>
+<div class="stack-md">
+<div class="seat-map" role="group" aria-label="Seat map">
+<div class="screen-bar t-overline">Screen</div>
+<div id="seat-rows" style="display:flex;flex-direction:column;gap:8px"></div>
+<div class="legend"><span><i></i>Available</span><span><i class="l-taken"></i>Taken</span><span><i class="l-yours"></i>Your seats</span><span><i class="l-open"></i>Left open on its own</span></div>
+</div>
+<p class="notice warn" id="seat-warning" hidden role="status"><span></span></p>
+<p class="notice warn" id="seat-split" hidden role="status"><span></span></p>
+</div>
+</div>
+<aside class="col-4"><div class="card tinted stack-md" style="position:sticky;top:var(--gap-lg)">
+<h2 class="t-subheading">Your order</h2>
+<p><strong data-film-title></strong><br><span class="muted" id="o-showtime"></span></p>
+<ul class="lines">
+<li><span id="o-tickets-label"></span><span id="o-tickets"></span></li>
+<li><span>Seats</span><span id="o-seats"></span></li>
+<li><span id="o-fee-label"></span><span id="o-fee"></span></li>
+<li class="total"><span>Total</span><span id="o-total"></span></li>
+</ul>
+<p class="t-small muted" id="seat-message" role="status"></p>
+<a class="btn btn-primary" id="review-link" href="checkout.html" aria-disabled="true">Review total</a>
+</div></aside>
+</div>
+</section>
+
+</main>
+<footer class="site-footer"><div class="page">
+<div><p class="t-label">Celebration Cinema</p><p class="t-small muted">Buy in advance so a sold-out showing doesn't derail the plan.</p></div>
+<div class="t-small muted"><p>Your tickets are bought in one payment for the whole group.</p><p>Student concept project, not affiliated with Celebration Cinema.</p><p>No real payment is taken. Do not enter real card details.</p></div>
+</div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>

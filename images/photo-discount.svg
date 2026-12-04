@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMid slice">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e1e1e5"/><stop offset="1" stop-color="#9a9aa3"/></linearGradient></defs>
-<rect width="1600" height="640" fill="url(#g)"/>
-<g transform="rotate(-8 800 320)"><path d="M300 170 h1000 a0 0 0 0 1 0 0 v110 a45 45 0 0 0 0 90 v100 h-1000 v-100 a45 45 0 0 0 0 -90 z" fill="#c9203b"/>
-<path d="M1000 170 v300" stroke="#fff" stroke-width="6" stroke-dasharray="18 16"/>
-<text x="360" y="330" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="120" fill="#fff">TUESDAY</text>
-<text x="362" y="420" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="54" fill="#ffd9de" letter-spacing="8">DISCOUNT DAY</text>
-<text x="1040" y="355" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="150" fill="#fff">$9</text></g>
-</svg>

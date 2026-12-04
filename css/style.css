@@ -192,16 +192,16 @@ a:hover { color: var(--action-primary-hover); }
 .field.is-error .hint { display: none; }
 
 /* imagery (original artwork in images/, no web addresses) */
-.poster.art-doomsday, .art-doomsday { background-image: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.78)), url("../images/poster-doomsday.svg"); background-size: cover; background-position: center; color: var(--text-inverse); }
-.poster.art-dune, .art-dune { background-image: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.72)), url("../images/poster-dune.svg"); background-size: cover; background-position: center; color: var(--text-inverse); }
+.poster.art-doomsday, .art-doomsday { background-image: linear-gradient(180deg, rgba(0,0,0,0.1) 20%, rgba(0,0,0,0.82)), url("../images/cc-doomsday.jpg"); background-size: cover; background-position: center; color: var(--text-inverse); }
+.poster.art-dune, .art-dune { background-image: linear-gradient(180deg, rgba(0,0,0,0.1) 20%, rgba(0,0,0,0.82)), url("../images/cc-dune.jpg"); background-size: cover; background-position: center; color: var(--text-inverse); }
 .poster.alt.art-dune { color: var(--text-inverse); }
-.banner { background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,0.86)), url("../images/banner-theater.svg") center / cover no-repeat; }
+.banner { background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,0.86)), url("../images/cc-seats.jpg") center / cover no-repeat; }
 .photo { background: url("../images/banner-friends.svg") center / cover no-repeat; }
-.photo.alt { background: url("../images/photo-discount.svg") center / cover no-repeat; }
+.photo.alt { background: url("../images/cc-popcorn.jpg") center / cover no-repeat; }
 .film-head { display: flex; align-items: center; gap: var(--gap-md); }
 .thumb { width: 56px; height: 84px; flex: none; border-radius: var(--control); }
 .thumb-lg { width: 84px; height: 126px; }
-.movie-banner { min-height: 220px; border-radius: var(--card); background: linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.7)), url("../images/banner-theater.svg") center / cover no-repeat; }
+.movie-banner { min-height: 220px; border-radius: var(--card); background: linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.7)), url("../images/cc-aisle.jpg") center / cover no-repeat; }
 
 /* ---------- Responsive: one set of pages. Breakpoints recorded in DESIGN.md ----------
    phone  < 600   (design target 390): DESIGN.md Mobile mode values

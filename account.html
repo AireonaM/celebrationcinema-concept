@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Account | Celebration Cinema</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="account">
+<header class="site-header"><div class="page">
+<a class="brand" href="index.html">Celebration <span>Cinema</span></a>
+<nav class="nav" aria-label="Main"><a href="index.html">Movies</a><a href="showtimes.html">Showtimes</a><a href="theaters.html">Theaters</a><a href="tickets.html">My tickets</a><a href="account.html" aria-current="page">Account</a></nav>
+</div></header>
+
+<main>
+<section class="section page stack-lg" style="padding-top:var(--gap-lg)" id="signed-in">
+<div class="acct-head">
+<div class="avatar avatar-lg" aria-hidden="true">SR</div>
+<div class="acct-who"><p class="t-overline">Signed in</p><h1 class="t-heading">Hi, Sam</h1><p class="muted t-small">Sam Rivera · sam.rivera@example.com</p></div>
+<button type="button" class="link-btn" id="sign-out">Sign out</button>
+</div>
+
+<div class="grid-12">
+<div class="col-8 stack-lg">
+
+<section class="stack-md" id="upcoming" aria-labelledby="up-h">
+<h2 class="t-subheading" id="up-h">Next up</h2>
+<article class="card next-up">
+<div class="next-media art-doomsday" role="img" aria-label="Avengers: Doomsday artwork"><span class="tag">In 10 days</span></div>
+<div class="stack-md">
+<div><h3 class="t-heading">Avengers: Doomsday</h3><p class="muted">Fri, Dec 18 · 7:30 PM · 70mm IMAX</p></div>
+<ul class="lines">
+<li><span>Theater</span><span>Celebration Cinema GR North</span></li>
+<li><span>Seats</span><span>C6, C7, C8</span></li>
+<li><span>Coming with you</span><span>Maya, Dev</span></li>
+<li><span>Paid</span><span>$42.00</span></li>
+</ul>
+<a class="btn btn-primary" href="tickets.html">View tickets</a>
+<a class="btn btn-secondary" href="showtimes.html">Change showtime</a>
+</div>
+</article>
+<div class="card stack-md" id="no-upcoming" hidden><h3 class="t-subheading">No outings yet</h3><p class="muted">When you buy tickets for your friends, your next outing shows up here first.</p><a class="btn btn-primary" href="index.html">Browse movies</a></div>
+</section>
+
+<section class="stack-md" id="past" aria-labelledby="past-h">
+<h2 class="t-subheading" id="past-h">Past outings</h2>
+<ul class="outings">
+<li class="outing"><div class="thumb thumb-lg photo-seats" role="img" aria-label="Red cinema seats"></div><div><h3 class="t-label">The Last Lighthouse</h3><p class="t-small muted">Sat, Nov 21 · 4:00 PM · 4 tickets · $50.00</p></div><a class="btn btn-secondary" href="showtimes.html">Book again</a></li>
+<li class="outing"><div class="thumb thumb-lg photo-popcorn" role="img" aria-label="Popcorn on the floor"></div><div><h3 class="t-label">Midnight at the Marquee</h3><p class="t-small muted">Tue, Nov 10 · 7:30 PM · 3 tickets · $27.00 · Discount Day</p></div><a class="btn btn-secondary" href="showtimes.html">Book again</a></li>
+<li class="outing"><div class="thumb thumb-lg photo-aisle" role="img" aria-label="Red theater curtains"></div><div><h3 class="t-label">Paper Moons</h3><p class="t-small muted">Fri, Oct 23 · 10:15 PM · 2 tickets · $25.00</p><p class="t-small"><span class="tag tag-quiet">Cancelled</span> <span class="muted">Refunded $25.00 on Oct 22</span></p></div><a class="btn btn-secondary" href="showtimes.html">Book again</a></li>
+</ul>
+</section>
+
+</div>
+
+<aside class="col-4 stack-lg">
+
+<section class="card stack-md" aria-labelledby="fr-h">
+<h2 class="t-subheading" id="fr-h">Friends you go with</h2>
+<ul class="people">
+<li><span class="avatar" aria-hidden="true">M</span><span><span class="t-label">Maya</span><br><span class="t-small muted">6 outings together</span></span></li>
+<li><span class="avatar alt" aria-hidden="true">D</span><span><span class="t-label">Dev</span><br><span class="t-small muted">5 outings together</span></span></li>
+<li><span class="avatar" aria-hidden="true">J</span><span><span class="t-label">Jo</span><br><span class="t-small muted">3 outings together</span></span></li>
+<li><span class="avatar alt" aria-hidden="true">P</span><span><span class="t-label">Priya</span><br><span class="t-small muted">2 outings together</span></span></li>
+</ul>
+</section>
+
+<section class="card stack-md" aria-labelledby="set-h">
+<h2 class="t-subheading" id="set-h">Settings</h2>
+<div class="settings">
+<button type="button" class="setting" role="switch" aria-checked="true" data-key="remind"><span><span class="t-label">Reminder</span><br><span class="t-small muted">30 minutes before the movie</span></span><span class="switch" aria-hidden="true"></span></button>
+<button type="button" class="setting" role="switch" aria-checked="true" data-key="together"><span><span class="t-label">Seats together</span><br><span class="t-small muted">Always look for side-by-side seats</span></span><span class="switch" aria-hidden="true"></span></button>
+<button type="button" class="setting" role="switch" aria-checked="false" data-key="deals"><span><span class="t-label">Discount Day alerts</span><br><span class="t-small muted">A note on Tuesdays</span></span><span class="switch" aria-hidden="true"></span></button>
+</div>
+<p class="t-small muted">Favorite theater: Celebration Cinema GR North</p>
+</section>
+
+<section class="card tinted stack-md" aria-labelledby="pay-h">
+<div class="row" style="justify-content:space-between"><h2 class="t-subheading" id="pay-h">Saved card</h2><span class="tag">Demo</span></div>
+<p class="t-label">Demo card ending 0000</p>
+<p class="t-small muted">Sam Rivera · Expires 12/30</p>
+<p class="t-small muted">This is a demo. No real card is saved, and nothing on this page collects payment details.</p>
+</section>
+
+</aside>
+</div>
+</section>
+
+<section class="section page" id="signed-out" hidden>
+<div class="card stack-md" style="max-width:480px">
+<p class="t-overline">Signed out</p>
+<h1 class="t-heading">You're signed out</h1>
+<p class="muted">Sign back in to see your outings, friends and settings. This is a demo, so there is no password.</p>
+<button type="button" class="btn btn-primary" id="sign-in">Sign in as Sam (demo)</button>
+<a class="btn btn-secondary" href="index.html">Browse movies</a>
+</div>
+</section>
+</main>
+<footer class="site-footer"><div class="page">
+<div><p class="t-label">Celebration Cinema</p><p class="t-small muted">Buy in advance so a sold-out showing doesn't derail the plan.</p></div>
+<div class="t-small muted"><p>Your tickets are bought in one payment for the whole group.</p><p>Student concept project, not affiliated with Celebration Cinema.</p><p>No real payment is taken. Do not enter real card details.</p></div>
+</div></footer>
+<script src="js/account.js"></script>
+</body>
+</html>
